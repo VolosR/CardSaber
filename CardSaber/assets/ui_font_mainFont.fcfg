@@ -1,0 +1,16 @@
+{
+  "codename": "mainFont",
+  "ttf_path": "\\assets\\BebasNeue-Regular.otf",
+  "bin_path": "\\assets\\ui_font_mainFont.bin",
+  "c_path": "\\assets\\ui_font_mainFont.c",
+  "cfg_path": "\\assets\\ui_font_mainFont.fcfg",
+  "size": 24,
+  "bpp": 1,
+  "letters": 0,
+  "ranges": [
+    "0x20-0x7f"
+  ],
+  "symbols": "",
+  "customparams": "--no-compress --no-prefilter",
+  "uploaded": false
+}
